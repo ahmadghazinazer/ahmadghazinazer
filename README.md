@@ -12,7 +12,7 @@ I build production AI end to end: multi-agent systems, evaluated RAG pipelines, 
 
 ### What I work on
 
-- **Etihadi Atlas:** the bank's private generative AI, now open to every employee. Qwen3.8-27B fine-tuned with LoRA on bank policies and procedures, secure agents across GitHub, Jira, email, and internal systems, privacy-screened web research, analysis of documents up to 50,000 pages and Excel files, and open-source image and video generation, served with vLLM on AWS.
+- **Etihadi Atlas:** the bank's private generative AI, now open to every employee. Qwen3.8-27B fine-tuned with LoRA on bank policies and procedures, secure agents across GitHub, Jira, email, and internal systems, privacy-screened web research, analysis of documents up to 50,000 pages and Excel files, and open-source image and video generation with FLUX and Wan, served with vLLM on AWS.
 - **Agentic AI:** an orchestration agent coordinating nine specialized subagents across GitHub, Jira, and SonarCloud, with persisted stages, checkpoints, recovery, and policy-controlled tools.
 - **Evaluated RAG:** grounded, cited answers measured with RAGAS and LLM-as-a-Judge (89% retrieval accuracy).
 - **AI code security:** code property graphs, graph neural networks, and CWE-guided LLM review.
