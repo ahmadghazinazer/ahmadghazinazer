@@ -2,7 +2,7 @@
 
 **Senior Machine Learning Engineer · AI & Agentic AI Specialist** at Bank al Etihad, Amman, Jordan.
 
-I build production AI end to end: multi-agent systems, evaluated RAG pipelines, deep learning models, and private GPU inference across AWS, Oracle OCI, and air-gapped clusters. I'm also co-founder and Managing Director of **TEDxAmman**, the largest TEDx conference in MENA.
+I build production AI end to end: multi-agent systems, evaluated RAG pipelines, deep learning models, and private GPU inference across AWS, Oracle OCI, and clusters. I'm also co-founder and Managing Director of **TEDxAmman**, the largest TEDx conference in MENA.
 
 [![Website](https://img.shields.io/badge/ahmadalnazer.com-0A0A0A?style=flat&logo=googlechrome&logoColor=white)](https://ahmadalnazer.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadghazinazer/)
