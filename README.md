@@ -36,11 +36,6 @@ Most of my enterprise work is private. Case studies and screenshots are on [ahma
 
 AWS Certified Generative AI Developer – Professional · Google Cloud Professional Machine Learning Engineer · AWS Certified Solutions Architect – Professional · ISACA AAISM · ISACA CISM · COBIT 2019 Foundation
 
-### Public work
-
-- [**ahmadalnazer.com**](https://github.com/ahmadghazinazer/ahmadalnazer.com): source for my portfolio site (React, Vite, Netlify Functions), including a bilingual assistant grounded only in the site content, with link sanitization, input limits and rate limiting, plus Google Calendar booking.
-- [**TEDxAmman platform**](https://tedxamman.org) (private repo): the conference website and operations platform (React, TypeScript, Supabase, Cloudflare Workers), with ticketing, QR check-in, and organizer tools for 4,000+ attendees.
-
 ---
 
 Open to conversations about LLM systems, agentic AI, and AI engineering roles. Reach me on [LinkedIn](https://www.linkedin.com/in/ahmadghazinazer/) or through [my website](https://ahmadalnazer.com/#contact).
