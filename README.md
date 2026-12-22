@@ -38,6 +38,7 @@ AWS Certified Generative AI Developer – Professional · Google Cloud Professio
 
 ### Public work
 
+- [**ahmadalnazer.com**](https://github.com/ahmadghazinazer/ahmadalnazer.com): source for my portfolio site (React, Vite, Netlify Functions), including a bilingual assistant grounded only in the site content, with link sanitization, input limits and rate limiting, plus Google Calendar booking.
 - [**tedx_amman**](https://github.com/ahmadghazinazer/tedx_amman): the TEDxAmman conference website and operations platform (React, TypeScript, Supabase, Cloudflare Workers), with ticketing, QR check-in, and organizer tools for 4,000+ attendees.
 
 ---
