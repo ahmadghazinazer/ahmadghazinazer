@@ -12,12 +12,13 @@ I build production AI end to end: multi-agent systems, evaluated RAG pipelines, 
 
 ### What I work on
 
+- **Etihadi Atlas:** the bank's private generative AI, now open to every employee. Qwen3.8-27B fine-tuned with LoRA on bank policies and procedures, secure agents across GitHub, Jira, email, and internal systems, privacy-screened web research, analysis of documents up to 50,000 pages and Excel files, and open-source image and video generation, served with vLLM on AWS.
 - **Agentic AI:** an orchestration agent coordinating nine specialized subagents across GitHub, Jira, and SonarCloud, with persisted stages, checkpoints, recovery, and policy-controlled tools.
 - **Evaluated RAG:** grounded, cited answers measured with RAGAS and LLM-as-a-Judge (89% retrieval accuracy).
 - **AI code security:** code property graphs, graph neural networks, and CWE-guided LLM review.
 - **Fraud-risk ML:** Isolation Forest, gradient boosting, autoencoders, and GNNs, with SHAP/LIME explanations for auditors.
-- **LLM inference:** vLLM and LiteLLM on multi-node GPU clusters, with tensor parallelism and authenticated serving.
-- **Voice AI:** bilingual Arabic/English agents and avatars combining speech recognition, LLM reasoning, and speech synthesis.
+- **LLM inference:** vLLM and LiteLLM on multi-node GPU clusters, with tensor parallelism and authenticated serving, scaling to 3× AWS g7e.4xlarge (NVIDIA RTX PRO 6000 Blackwell).
+- **Voice AI:** bilingual Arabic/English voice agents and animated avatars that speak on video, combining speech recognition, LLM reasoning, and speech synthesis.
 
 Most of my enterprise work is private. Case studies and screenshots are on [ahmadalnazer.com](https://ahmadalnazer.com/#projects).
 
@@ -25,7 +26,7 @@ Most of my enterprise work is private. Case studies and screenshots are on [ahma
 
 | Area | Tools |
 | --- | --- |
-| LLMs & agents | RAG, MCP, LangGraph, LangChain, LlamaIndex, Hugging Face Transformers, LoRA/QLoRA, RAGAS, LLM-as-a-Judge |
+| LLMs & agents | Qwen, RAG, MCP, LangGraph, LangChain, LlamaIndex, Hugging Face Transformers, LoRA/QLoRA, RAGAS, LLM-as-a-Judge |
 | ML & deep learning | PyTorch, scikit-learn, XGBoost/LightGBM, GNNs, YOLO, OpenCV, SHAP/LIME |
 | Inference | vLLM, LiteLLM, CUDA, TensorRT-LLM, Triton Inference Server, ONNX, INT8/FP16 quantization |
 | Data | FastAPI, PostgreSQL, pgvector, Qdrant, Milvus, hybrid search & rerankers, OCR pipelines |
